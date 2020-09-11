@@ -1,1 +1,2 @@
-Welcome to the team-glampfire-trail-mix wiki!
+# What's the Scoop?
+
