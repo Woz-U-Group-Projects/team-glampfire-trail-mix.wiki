@@ -14,4 +14,4 @@ What's the Scoop is designed to be a simple content management system (CMS). It 
 
 First, get the prerequisites installed:
 
-[Prerequisites](Prerequisites.md)
+[[Prerequisites|Prerequisites.md]]
