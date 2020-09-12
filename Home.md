@@ -10,3 +10,8 @@ What's the Scoop is designed to be a simple content management system (CMS). It 
 - [Quill](https://quilljs.com)
 - [Project Lombok](https://projectlombok.org)
 
+## Getting Started
+
+First, get the prerequisites installed:
+
+[Prerequisites](Prerequisites.md)
