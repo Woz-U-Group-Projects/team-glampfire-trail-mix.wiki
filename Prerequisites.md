@@ -4,7 +4,7 @@ This isn't the type of blog where you copy some already generated files to a ser
 
 ----
 
-## **macOS**
+## macOS
 
 ### Homebrew
 
@@ -34,7 +34,7 @@ npm install -g @angular/cli@^8
 
 ----
 
-## **Debian / Ubuntu**
+## Debian / Ubuntu
 
 Simply run the following commands:
 
@@ -50,25 +50,25 @@ sudo npm install -g @angular/cli@^8
 
 The following programs need to be installed:
 
-### <span style="text-decoration: underline">Git</span>
+### <Git
 
 Go to the [Git](https://git-scm.com) website and download & install the [Latest source Release](https://git-scm.com/downloads).
 
-### <span style="text-decoration: underline">Backend</span>
+### Backend
 
-#### **OpenJDK**
+#### OpenJDK
 
 Go to the [OpenJDK](https://openjdk.java.net) website and download the [Windows/x64 zip](https://jdk.java.net/14) file.
 
 In File Explorer, navigate to the `openjdk` zip file that was downloaded, probably in the `Downloads` folder, and open it. Next, right click and choose Copy on `jdk`  folder. Navigate to `C:\Program Files` and paste the copied folder.
 
-#### **Maven**
+#### Maven
 
 Got to the [Apache Maven Project](https://maven.apache.org) website and download the [Binary zip archive](https://maven.apache.org/download.html).
 
 In File Explorer, navigate to the `apache-maven` zip file that was downloaded, probably in the `Downloads` folder, and open it. Next, right click and choose Copy on `apache-maven`  folder. Navigate to `C:\Program Files` and paste the copied folder.
 
-#### **Environment Variables**
+#### Environment Variables
 
 JAVA_HOME needs to be created and PATH needs to be updated.
 
@@ -86,6 +86,6 @@ Default locale: en_US, platform encoding: Cp1252
 OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 ```
 
-### <span style="text-decoration: underline">Frontend</span>
+### Frontend
 
 
