@@ -50,7 +50,7 @@ sudo npm install -g @angular/cli@^8
 
 The following programs need to be installed:
 
-### <Git
+### Git
 
 Go to the [Git](https://git-scm.com) website and download & install the [Latest source Release](https://git-scm.com/downloads).
 
