@@ -3,7 +3,6 @@
 This isn't the type of blog where you copy some already generated files to a server. Rather, you generate the files yourself. There are a few things that need to be installed in order to do this.
 
 ----
-
 ## macOS
 
 ### Homebrew
@@ -33,7 +32,6 @@ npm install -g @angular/cli@^8
 ```
 
 ----
-
 ## Debian / Ubuntu
 
 Simply run the following commands:
@@ -45,7 +43,6 @@ sudo npm install -g @angular/cli@^8
 ```
 
 ----
-
 ## **Windows 10**
 
 The following programs need to be installed:
@@ -76,7 +73,7 @@ Open up System Properties (WinKey + Pause) and click on `Advanced system setting
 
 Next, select the `Path` user variable and click on the `Edit...` followed by the `New` button. Type in the location of the `apache-maven\bin` folder. For me, I typed in C:\Program Files\apache-maven-3.6.3\bin. Click on the OK buttons, three times, to close the windows. Close the System Properties window as well.
 
-Finally, test that everything is setup correctly by opening the Git Bash program (installed above) and executing the command `mvn -v`. The output should look about like:
+Finally, test that everything is setup correctly by opening the Git Bash program (installed above) and executing the command `mvn -v`. The output should look something like:
 
 ```
 Apache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)
@@ -88,4 +85,17 @@ OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 
 ### Frontend
 
+First, download and install [Node.js](https://nodejs.org) - the Current version.
 
+Finally, run the following command:
+
+```
+npm install -g @angular/cli@^8
+```
+
+----
+## NOTE
+
+__Angular__: The @anuglar/cli version number doesn't have to be locked in at 8. By default, if a higher version of Angular is installed, the lower version associated with this project will be used.
+
+__OpenJDK__: There is nothing in the backend code base that locks the version to be 14. Version 8 and higher will work. Lower versions may work but have not been tested.
