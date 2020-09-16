@@ -21,3 +21,13 @@ First, get the [prerequisites](Prerequisites) installed.
 Then setup [MongoDB Atlas](MongoDBAtlas) or [MongoDB](MongoDB).
 
 Finally, do the, hopefully, simple [installation](Install).
+
+----
+After installation, loading up the main web page will generate default settings. When going to the Admin page, you'll be prompted to register. This is a one time deal. After registering, the register page will only go to the login page. Even using `curl` or _Postman_, all additional POSTs are ignored. GETs and PUTs are only done via authentication and the returned user's hashed password is an empty string.
+
+Once logged in, you're taken to the profile page to enter your information. The main blog configuration is in the Settings tab.
+
+Creating and editing posts are done via the Quill editor. Images can be aligned and resized. The toolbar adjusts given the screen size.
+
+----
+[Additional Information](AdditionalInfo) is also available.
