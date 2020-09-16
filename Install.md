@@ -12,7 +12,7 @@ __HTTPS__
 git clone https://github.com/Woz-U-Group-Projects/team-glampfire-trail-mix.git
 ```
 
-After cloning, go into the folder:
+After cloning, go into the main project folder:
 
 ```
 cd team-glampfire-trail-mix
