@@ -43,7 +43,7 @@ sudo npm install -g @angular/cli@^8
 ```
 
 ----
-## **Windows 10**
+## Windows 10
 
 The following programs need to be installed:
 

@@ -16,13 +16,8 @@ What's the Scoop is designed to be a simple content management system (CMS). It 
 ----
 ## Getting Started
 
-First, get the prerequisites installed:
+First, get the [prerequisites](Prerequisites) installed.
 
-[Prerequisites](Prerequisites)
+Then setup [MongoDB Atlas](MongoDBAtlas) or [MongoDB](MongoDB).
 
-Then setup MongoDB Atlas:
-[MongoDB Atlas](MongoDB-Atlas)
-
-Finally, do the, hopefully, simple installation:
-
-[Install](Install)
+Finally, do the, hopefully, simple [installation](Install).
