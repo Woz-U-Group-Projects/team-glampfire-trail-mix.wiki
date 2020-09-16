@@ -80,7 +80,7 @@ Copy the environments dist files:
 
 ```
 cp src/environments/environment.ts.dist src/environments/environment.ts
-cp src/environments/environment.prod.ts.dist src/environments/environgment.prod.ts
+cp src/environments/environment.prod.ts.dist src/environments/environment.prod.ts
 ```
 
 Both files are setup for development/testing on the local machine. Change them to point to the actual development/testing backend server and the production backend server.
