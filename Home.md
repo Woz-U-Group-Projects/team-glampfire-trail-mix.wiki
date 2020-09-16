@@ -1,6 +1,6 @@
-# What's the Scoop?
+# What's the Scoop?&trade;
 
-What's the Scoop is designed to be a simple content management system (CMS). It was designed as the final full stack web development project for [Southern Careers Institute](https://scitexas.edu/woz/) powered by [Woz U](https://woz-u.com).
+_What's the Scoop?&trade;_ is designed to be a simple blogging platform. It was created as the final full stack web development project for [Southern Careers Institute](https://scitexas.edu/woz/) powered by [Woz U](https://woz-u.com).
 
 ----
 ## Technology Used
