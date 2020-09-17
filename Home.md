@@ -2,6 +2,20 @@
 
 _What's the Scoop?&trade;_ is designed to be a simple blogging platform. It was created as the final full stack web development project for [Southern Careers Institute](https://scitexas.edu/woz/) powered by [Woz U](https://woz-u.com).
 
+## Features
+
+* MongoDB is used so you don't have to be a brain surgeon to access the database
+* Simple themed interface based on [W3.CSS](https://www.w3schools.com/w3css/default.asp)
+* Blog, Profile, and Contact tabs on the main page
+* Post, Profile, Contact, and Settings tabs on the admin page
+* The simplicity of only one user - the admin
+* Sanity in the form of
+  * no commenting system and worring about spammers/haters/trolls/etc
+  * an easy to use and distraction free editor
+  * no plugins that are hard to configure or break each other
+  * a simple theming interface
+  * tiny learning curve once setup
+
 ----
 ## Technology Used
 
